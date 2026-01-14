@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SqlDatabaseAssistant", "SqlDatabaseAssistant\SqlDatabaseAssistant.csproj", "{1B328D0E-BF30-5319-C61E-19A7C27D6515}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B328D0E-BF30-5319-C61E-19A7C27D6515}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B328D0E-BF30-5319-C61E-19A7C27D6515}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B328D0E-BF30-5319-C61E-19A7C27D6515}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B328D0E-BF30-5319-C61E-19A7C27D6515}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3EC0CFE6-FD6C-4CD6-8DBB-F6BB123277DC}
+	EndGlobalSection
+EndGlobal
