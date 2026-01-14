@@ -105,6 +105,23 @@ You: Show me the structure of [your-table-name]
 You: examples
 ```
 
+**Try the Interactive Clarification feature:**
+
+The agent can ask YOU questions when it needs more information! Try asking something ambiguous:
+
+```
+You: Show me the recent sales data
+
+[Agent may ask you:]
+Agent: What time period would you like to see? (last 7 days, 30 days, this month?)
+
+You: Last 30 days
+
+Agent: [Proceeds to retrieve the data]
+```
+
+This makes the agent more helpful and interactive!
+
 ## Git Setup (Optional)
 
 If you're using version control:

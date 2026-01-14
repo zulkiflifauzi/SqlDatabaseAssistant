@@ -35,17 +35,18 @@ DatabaseAssistantAgent (Orchestrator)
     ↓
 OpenAI GPT-4 (Decision Engine)
     ↓
-ToolRegistry (5 Database Tools)
+ToolRegistry (6 Database Tools)
     ├── list_tables
     ├── get_table_schema
     ├── get_sample_data
     ├── get_table_relationships
-    └── execute_query (with safety validation)
+    ├── execute_query (with safety validation)
+    └── ask_user_question (interactive clarification)
 ```
 
 ## Available Tools
 
-The agent has access to 5 specialized database tools:
+The agent has access to 6 specialized database tools:
 
 | Tool | Purpose | Example Use |
 |------|---------|-------------|
@@ -54,6 +55,40 @@ The agent has access to 5 specialized database tools:
 | **get_sample_data** | Get sample rows | Seeing actual data format |
 | **get_table_relationships** | Show foreign keys | Understanding table connections |
 | **execute_query** | Run SELECT queries | Retrieving specific data |
+| **ask_user_question** | Ask clarifying questions | When user's request is ambiguous |
+
+## Interactive Clarification
+
+One of the key agentic features is the ability to **ask clarifying questions** when the agent needs more information:
+
+### Example Interaction:
+
+```
+You: Can you show me the lab water data?
+
+[Agent needs clarification]
+Agent: I found several tables that might contain lab water data. Could you please
+       clarify which specific data you're looking for? For example:
+       - Water quality measurements
+       - Water usage records
+       - Lab equipment water consumption
+       - Water test results
+
+You: Water quality measurements
+
+Agent: Great! Let me retrieve the water quality measurements for you...
+```
+
+### When the Agent Asks Questions:
+
+The agent will autonomously decide to ask for clarification when:
+- ✓ Your question uses domain-specific terms that aren't clear from the database
+- ✓ Multiple tables could contain the requested data
+- ✓ Time ranges or filters need to be specified (e.g., "recent" orders)
+- ✓ The relationship between tables is ambiguous
+- ✓ You ask about data that doesn't obviously map to table names
+
+This makes the interaction more natural and helps the agent provide exactly what you need!
 
 ## Safety Features
 

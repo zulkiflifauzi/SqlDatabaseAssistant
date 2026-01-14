@@ -16,7 +16,8 @@ public class ToolRegistry
             ["get_table_schema"] = new GetTableSchemaTool(connectionFactory),
             ["get_sample_data"] = new GetSampleDataTool(connectionFactory),
             ["get_table_relationships"] = new GetTableRelationshipsTool(connectionFactory),
-            ["execute_query"] = new ExecuteQueryTool(connectionFactory)
+            ["execute_query"] = new ExecuteQueryTool(connectionFactory),
+            ["ask_user_question"] = new AskUserQuestionTool()
         };
     }
 
